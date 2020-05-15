@@ -2,7 +2,7 @@ This command verifies a file. The verifying result will be displayed.
 
 Used GnuPG command:
 
-`gpg --batch --yes --verify <filename>`
+`gpg --homedir <path> --batch --yes --verify <filename>`
 
 Example 1:
 
