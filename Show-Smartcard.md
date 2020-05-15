@@ -2,4 +2,4 @@ This command shows the infos of the connected smart card.
 
 Used GnuPG command:
 
-`gpg --batch --yes --card-status`
+`gpg --homedir <path> --batch --yes --card-status`
