@@ -2,8 +2,8 @@ This command runs the GnuPG command to generate a new public/secret key.
 
 Used GnuPG commands:
 
-- gpg v1.4.x: `gpg --gen-key`
-- gpg v2.2.x: `gpg --full-generate-key`
+- gpg v1.4.x: `gpg --homedir <path> --gen-key`
+- gpg v2.2.x: `gpg --homedir <path> --full-generate-key`
 
 Example:
 
