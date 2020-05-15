@@ -1,0 +1,1 @@
+This command exports the selected public keys to a file.
