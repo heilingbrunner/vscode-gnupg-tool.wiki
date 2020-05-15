@@ -1,0 +1,1 @@
+This command opens a submenu with gnupg environment related commands.
