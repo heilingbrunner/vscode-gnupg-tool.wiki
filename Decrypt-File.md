@@ -1,0 +1,1 @@
+This command decrypts a selected file.
