@@ -1,0 +1,1 @@
+This command ends the gnupg session, which runs in the background. This will remove cached passphrases.
