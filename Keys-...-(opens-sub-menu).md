@@ -1,0 +1,1 @@
+This command opens a submenu with all key related commands.
