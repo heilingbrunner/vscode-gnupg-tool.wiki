@@ -28,6 +28,7 @@
 - [List Public Keys](https://github.com/heilingbrunner/vscode-gnupg-tool/wiki/List-Public-Keys)
 - [List Secret Keys](https://github.com/heilingbrunner/vscode-gnupg-tool/wiki/List-Secret-Keys)
 - [Show Smartcard](https://github.com/heilingbrunner/vscode-gnupg-tool/wiki/Show-Smartcard)
-- [Sign File](https://github.com/heilingbrunner/vscode-gnupg-tool/wiki/Sign-File)
+- [Sign File (detach-sign)](https://github.com/heilingbrunner/vscode-gnupg-tool/wiki/Sign-File-(detach-sign))
+- [Sign File (clear-sign)](https://github.com/heilingbrunner/vscode-gnupg-tool/wiki/Sign-File-(clear-sign))
 - [Trust ... (opens sub menu)](https://github.com/heilingbrunner/vscode-gnupg-tool/wiki/Trust-...-(opens-sub-menu))
 - [Verify File](https://github.com/heilingbrunner/vscode-gnupg-tool/wiki/Verify-File)
