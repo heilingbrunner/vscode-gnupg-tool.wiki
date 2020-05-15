@@ -1,5 +1,3 @@
-## Home
-
 ## Available Commands
 
 - [Check GnuPG]()
