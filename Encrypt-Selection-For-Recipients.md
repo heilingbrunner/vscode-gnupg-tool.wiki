@@ -1,0 +1,1 @@
+This command encrypts the selected text for selected recipients. The selected text will be replaced.
