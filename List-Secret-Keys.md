@@ -1,1 +1,1 @@
-This command lists all private/secret keys.
+This command lists all secret keys.
