@@ -1,0 +1,1 @@
+This command encrypts a selected file with a passphrase.
