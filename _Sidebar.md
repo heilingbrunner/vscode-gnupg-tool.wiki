@@ -1,6 +1,6 @@
 ## Available Commands
 
-- [Check GnuPG]()
+- [Check GnuPG](https://github.com/heilingbrunner/vscode-gnupg-tool/wiki/Check-GnuPG)
 - [Copy Fingerprint To Clipboard]()
 - [Copy KeyId To Clipboard]()
 - [Decrypt ... (opens sub menu)]()
