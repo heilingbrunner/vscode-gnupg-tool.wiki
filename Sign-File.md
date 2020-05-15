@@ -1,8 +1,13 @@
-This command signs a selected file. An additional signature file `*.sig` with the signing data will be generated.
+This command signs a selected file. An additional signature file will be generated.
 
-The document `<filename>.<ext>` will be signed with an additional ascii encoded signature file named `<filename>.<ext>.sig`.
+Example 1: 
 
-Example:
+Detach-Sign: `Message.txt.sig` will be generated. It contains only the signing data.
 
-- Document: `test.txt`
-- Signature file: `test.txt.sig`
+![](https://github.com/heilingbrunner/vscode-gnupg-tool/wiki/images/Sign-File-Detach-Sign-1.png)
+
+Example 2: 
+
+Clear-Sign: `Message.txt.asc` will be generated. It contains the content and the signing data.
+
+![](https://github.com/heilingbrunner/vscode-gnupg-tool/wiki/images/Sign-File-Clear-Sign-1.png)
