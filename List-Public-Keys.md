@@ -1,0 +1,1 @@
+This command lists all public keys.
