@@ -1,6 +1,6 @@
 ## Available Commands
 
-- [Check GnuPG](Check GnuPG)
+- [Check GnuPG]()
 - [Copy Fingerprint To Clipboard]()
 - [Copy KeyId To Clipboard]()
 - [Decrypt ... (opens sub menu)]()
