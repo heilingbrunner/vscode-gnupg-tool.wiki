@@ -1,0 +1,1 @@
+This command verifies a file with a additional sign file. The verifying result will be displayed.
