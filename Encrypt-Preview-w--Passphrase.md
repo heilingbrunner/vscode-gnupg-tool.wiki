@@ -1,0 +1,1 @@
+This command encrypts a file with a passphrase to a preview. No encryption result is saved to file.
