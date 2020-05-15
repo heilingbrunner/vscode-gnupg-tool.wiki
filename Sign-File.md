@@ -1,1 +1,1 @@
-This command signs a selected file. A additional file with the signing data will be generated.
+This command signs a selected file. An additional file with the signing data will be generated.
