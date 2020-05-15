@@ -1,0 +1,1 @@
+This command copies the selected fingerprint to the clipboard.
