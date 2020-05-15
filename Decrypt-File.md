@@ -1,1 +1,1 @@
-This command decrypts a selected file.
+This command decrypts a selected file. The decryption result is saved to file `*.asc`.
