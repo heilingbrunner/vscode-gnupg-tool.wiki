@@ -2,7 +2,7 @@ This command checks the GnuPG installation and version.
 
 Used GnuPG command:
 
-`gpg --version`
+`gpg --homedir <path> --version`
 
 Example:
 
