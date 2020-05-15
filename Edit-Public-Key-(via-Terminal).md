@@ -2,7 +2,7 @@ This command opens the terminal and runs the gnupg command to edit the selected 
 
 Used GnuPG command:
 
-`gpg --edit-key <fingerprint>`
+`gpg --homedir <path> --edit-key <fingerprint>`
 
 Example:
 
