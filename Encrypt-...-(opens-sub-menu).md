@@ -1,0 +1,1 @@
+This command open a submenu with all related encryption commands.
