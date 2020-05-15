@@ -1,0 +1,1 @@
+This command checks the installation and version of gnupg.
