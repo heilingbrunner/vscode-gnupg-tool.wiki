@@ -1,0 +1,1 @@
+This command decrypts a selected file and shows only a preview. No decryption result is saved to file.
