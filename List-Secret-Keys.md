@@ -2,7 +2,7 @@ This command lists all secret keys.
 
 Used GnuPG command:
 
-`gpg -K --with-colons --fingerprint`
+`gpg --homedir <path> -K --with-colons --fingerprint`
 
 Example:
 
