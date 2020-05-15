@@ -1,0 +1,1 @@
+This command runs the gnupg command to generate a new public/secret key.
