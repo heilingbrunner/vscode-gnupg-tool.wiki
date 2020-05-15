@@ -1,0 +1,1 @@
+This command decrypts the selected text section in the editor an replaces it.
