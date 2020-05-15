@@ -1,8 +1,8 @@
 ## Available Commands
 
 - [Check GnuPG](https://github.com/heilingbrunner/vscode-gnupg-tool/wiki/Check-GnuPG)
-- [Copy Fingerprint To Clipboard]()
-- [Copy KeyId To Clipboard]()
+- [Copy Fingerprint To Clipboard](https://github.com/heilingbrunner/vscode-gnupg-tool/wiki/Copy-Fingerprint-To-Clipboard)
+- [Copy KeyId To Clipboard](https://github.com/heilingbrunner/vscode-gnupg-tool/wiki/Copy-KeyId-To-Clipboard)
 - [Decrypt ... (opens sub menu)]()
 - [Decrypt File]()
 - [Decrypt Preview]()
