@@ -1,0 +1,1 @@
+This command deletes only the private key from the key store.
