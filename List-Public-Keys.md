@@ -2,7 +2,7 @@ This command lists all public keys.
 
 Used GnuPG command:
 
-`gpg -k --with-colons --fingerprint`
+`gpg --homedir <path> -k --with-colons --fingerprint`
 
 Example:
 
