@@ -1,0 +1,1 @@
+This command encrypts a selected text wit a passphrase. The selected text will be replaced with the encryption result.
