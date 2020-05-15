@@ -1,0 +1,1 @@
+This command opens a submenu with all related trust commands.
