@@ -1,0 +1,1 @@
+This command shows the infos of the connected smart card.
