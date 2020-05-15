@@ -1,0 +1,1 @@
+This command encrypts a file for the selected recipients.
