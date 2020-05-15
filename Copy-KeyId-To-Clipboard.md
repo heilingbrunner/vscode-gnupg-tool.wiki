@@ -1,0 +1,1 @@
+This command copies the key id to the system clipboard.
