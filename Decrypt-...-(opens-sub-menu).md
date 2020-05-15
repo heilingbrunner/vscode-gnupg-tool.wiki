@@ -1,0 +1,1 @@
+This command opens a submenu for all related decryption commands.
