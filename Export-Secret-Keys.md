@@ -1,0 +1,1 @@
+This command exports the selected secret keys to a file.
