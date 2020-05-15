@@ -2,4 +2,4 @@ This command deletes the selected public key from the key store. Public keys can
 
 Used GnuPG command:
 
-`gpg --batch --yes --delete-keys <fingerprint>`
+`gpg --homedir <path> --batch --yes --delete-keys <fingerprint>`
