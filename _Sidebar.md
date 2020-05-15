@@ -9,7 +9,7 @@
 - [Decrypt Selection](https://github.com/heilingbrunner/vscode-gnupg-tool/wiki/Decrypt-Selection)
 - [Delete Key](https://github.com/heilingbrunner/vscode-gnupg-tool/wiki/Delete-Key)
 - [Delete Secret Key](https://github.com/heilingbrunner/vscode-gnupg-tool/wiki/Delete-Secret-Key)
-- [Edit Public Key (with use of the internal terminal)](https://github.com/heilingbrunner/vscode-gnupg-tool/wiki/Edit-Public-Key-(with-use-of-the-internal-terminal))
+- [Edit Public Key (via Terminal)](https://github.com/heilingbrunner/vscode-gnupg-tool/wiki/Edit-Public-Key-(via-Terminal))
 - [Encrypt ... (opens sub menu)](https://github.com/heilingbrunner/vscode-gnupg-tool/wiki/Encrypt-...-(opens-sub-menu))
 - [Encrypt File For Recipients](https://github.com/heilingbrunner/vscode-gnupg-tool/wiki/Encrypt-File-For-Recipients)
 - [Encrypt File w/ Passphrase](https://github.com/heilingbrunner/vscode-gnupg-tool/wiki/Encrypt-File-w--Passphrase)
