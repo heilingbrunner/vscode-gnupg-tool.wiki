@@ -1,1 +1,0 @@
-This command deletes the selected public/secret key from the key store. 
