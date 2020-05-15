@@ -22,7 +22,7 @@
 - [Export Public Keys](https://github.com/heilingbrunner/vscode-gnupg-tool/wiki/Export-Public-Keys)
 - [Export Secret Keys](https://github.com/heilingbrunner/vscode-gnupg-tool/wiki/Export-Secret-Keys)
 - [Export Secret Sub-Keys](https://github.com/heilingbrunner/vscode-gnupg-tool/wiki/Export-Secret-Sub-Keys)
-- [Generate Key](https://github.com/heilingbrunner/vscode-gnupg-tool/wiki/Generate-Key-(via-Terminal))
+- [Generate Key (via Terminal)](https://github.com/heilingbrunner/vscode-gnupg-tool/wiki/Generate-Key-(via-Terminal))
 - [Import Keys](https://github.com/heilingbrunner/vscode-gnupg-tool/wiki/Import-Keys)
 - [Keys ... (opens sub menu)](https://github.com/heilingbrunner/vscode-gnupg-tool/wiki/Keys-...-(opens-sub-menu))
 - [List Public Keys](https://github.com/heilingbrunner/vscode-gnupg-tool/wiki/List-Public-Keys)
