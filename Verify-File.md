@@ -1,8 +1,22 @@
-This command verifies a file with a additional signature file. The verifying result will be displayed.
-Select the signature file `<filename>.<ext>.sig` to verify the beside document file `<filename>.<ext>`. When the document is missing, the command fails.
+This command verifies a file. The verifying result will be displayed.
 
-Example:
+Example 1:
 
-- Signature file: `test.txt.sig`
-- Document: `test.txt`
+__Detach-Sign__:
+
+- Select the signature file: `Message.txt.sig`
+- Right click file, select `Verify File`
+- Document: `Message.txt`. This file must be present !
 - Verifying result will be displayed
+
+![](https://github.com/heilingbrunner/vscode-gnupg-tool/wiki/images/Verify-Detach-sign-1.png)
+
+Example 2:
+
+__Clear-Sign__:
+
+- Signature file: `Message.txt.asc`
+- Right click file, select `Verify File`
+- Verifying result will be displayed
+
+![](https://github.com/heilingbrunner/vscode-gnupg-tool/wiki/images/Verify-Clear-sign-1.png)
