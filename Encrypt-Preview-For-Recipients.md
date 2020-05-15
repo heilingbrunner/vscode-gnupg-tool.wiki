@@ -1,0 +1,1 @@
+This command encrypts a file for a recipient to a preview. No encryption result is saved to file.
