@@ -15,7 +15,7 @@
 - [Encrypt File w/ Passphrase](https://github.com/heilingbrunner/vscode-gnupg-tool/wiki/Encrypt-File-w--Passphrase)
 - [Encrypt Preview w/ Recipients](https://github.com/heilingbrunner/vscode-gnupg-tool/wiki/Encrypt-Preview-w--Recipients)
 - [Encrypt Preview w/ Passphrase](https://github.com/heilingbrunner/vscode-gnupg-tool/wiki/Encrypt-Preview-w--Passphrase)
-- [Encrypt Selection For Recipients](https://github.com/heilingbrunner/vscode-gnupg-tool/wiki/Encrypt-Selection-For-Recipients)
+- [Encrypt Selection w/ Recipients](https://github.com/heilingbrunner/vscode-gnupg-tool/wiki/Encrypt-Selection-w--Recipients)
 - [Encrypt Selection w/ Passphrase](https://github.com/heilingbrunner/vscode-gnupg-tool/wiki/Encrypt-Selection-w--Passphrase)
 - [End Session](https://github.com/heilingbrunner/vscode-gnupg-tool/wiki/End-Session)
 - [Environment ... (opens sub menu)](https://github.com/heilingbrunner/vscode-gnupg-tool/wiki/Environment-...-(opens-sub-menu))
